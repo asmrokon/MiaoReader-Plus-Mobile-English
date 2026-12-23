@@ -10,9 +10,9 @@ Prepare, analyze, translate, rebuild, and verify an English localization of the 
 
 ## Current Status
 
-- **Stage:** Stage 1 complete — Previous `.rpk` project studied, workspace initialized, original mobile APK staged locally (ignored by Git).
-- **APK Analysis / Translation:** Not started yet. No technical claims about the APK's internal structure or localization mechanism are made until Stage 2 inspection.
-- **Release Status:** No APK built or published.
+- **Stage:** Stage 4 complete — English localization completed, rebuilt, signed, and released.
+- **APK Analysis / Translation:** Completed. Localization performed via Android `strings.xml` resource patching.
+- **Release Status:** Published (v26.7.0-en.1).
 
 ## Original Target Binary
 
@@ -27,16 +27,43 @@ Prepare, analyze, translate, rebuild, and verify an English localization of the 
 ```text
 MiaoReader-Plus-Mobile-English/
 ├── original/       # Original unmodified APK (gitignored)
-├── research/       # Package analysis and reverse-engineering notes (Stage 2+)
-├── scripts/        # Extraction, translation, rebuild, and verification scripts
-├── translations/   # String inventories, glossaries, and translation mappings
-├── working/        # Temporary unpacked/modified build workspace (gitignored)
-├── dist/           # Built output artifacts and checksums (gitignored)
-├── docs/           # Project documentation and previous RPK study notes
-├── tests/          # Automated integrity and verification checks
+├── research/       # Package analysis and reverse-engineering notes
+├── scripts/        # Extraction, patching, rebuilding, and verification scripts
+├── translations/   # Source translation resources and mappings
+├── working/        # Temporary unpacked build workspace (gitignored)
+├── dist/           # Built output artifacts (gitignored)
+├── docs/           # Technical documentation
+├── tests/          # Verification scripts
 ├── .gitignore
 └── README.md
 ```
+
+## Build from Source
+
+To reproduce this localization:
+
+1. **Install Dependencies:**
+   - [Java JDK 17+](https://adoptium.net/)
+   - [Apktool](https://github.com/iBotPeaches/Apktool)
+   - [uber-apk-signer](https://github.com/patrickfav/uber-apk-signer)
+
+2. **Setup:**
+   Place your original `V26.7.0.apk` in the `original/` directory.
+
+3. **Execution:**
+   Run the build script to automate the decompilation, resource patching, and rebuilding process:
+   ```bash
+   ./scripts/build.sh
+   ```
+
+4. **Signing:**
+   The script will produce an unsigned APK in `dist/`. Sign it using your preferred keystore or the `uber-apk-signer` tool.
+
+5. **Verification:**
+   Run the verification script to ensure your build integrity:
+   ```bash
+   ./tests/verify.sh
+   ```
 
 ## Attribution
 
