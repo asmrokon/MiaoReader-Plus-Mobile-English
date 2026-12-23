@@ -16,7 +16,7 @@ Prepare, analyze, translate, rebuild, and verify an English localization of the 
 
 ## Original Target Binary
 
-- **Source Path:** `/home/spook/Downloads/V26.7.0/V26.7.0.apk`
+- **Source Path:** `original/V26.7.0.apk`
 - **Local Copy (untracked):** `original/V26.7.0.apk`
 - **Size:** `18,965,723` bytes (~18.09 MB)
 - **SHA-256:** `1028f5100e7536065d015f16b6f32f2d419047300341fa1f9bfcd521ac3e503f`
@@ -71,4 +71,4 @@ Related upstream projects identified from the previous wearable localization (`M
 
 - **Original MiaoReader Project:** [BandBBS-Vela-Dev/com.bandbbs.ebook](https://github.com/BandBBS-Vela-Dev/com.bandbbs.ebook) (maintainer: 爅峫 / Moye)
 - **Maintained Derivative (弦电子书 / MiaoReader Plus):** [youshen2/com.bandbbs.ebook](https://github.com/youshen2/com.bandbbs.ebook) (maintainer: 洛汐 / youshen2)
-- **Previous Wearable Localization:** [asmrokon/MiaoReader-Plus-English](https://github.com/asmrokon/MiaoReader-Plus-English) (local workspace: `~/Projects/MiaoReader-English`)
+- **Previous Wearable Localization:** [asmrokon/MiaoReader-Plus-English](https://github.com/asmrokon/MiaoReader-Plus-English) (local workspace: `Projects/MiaoReader-English`)
